@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h2>My Portfolio</h2>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+      <h1>Hello, I'm Vijay Babu</h1>
+      <h3>B.Tech Information Technology Student</h3>
+      <p>Welcome to my personal portfolio website.</p>
+      <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year B.Tech Information Technology student. I am interested
+        in web development, programming and technology. I love learning new
+        skills and building projects.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="grid">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">Java</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>Personal resume website using HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+          <h3>AquaShield AI</h3>
+          <p>AI-based flood early warning system.</p>
+        </div>
+
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>Learning full stack web development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter Your Name" required />
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter Your Email"
+          required
+        />
+
+        <textarea
+          id="message"
+          placeholder="Enter Your Message"
+          required
+        ></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="result"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
